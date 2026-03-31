@@ -31,7 +31,11 @@ app.set('io', io);
 // ── Middleware ────────────────────────────────────────────────────────────────
 // Allow cross-origin requests from the frontend (CORS)
 app.use(cors({
-  origin: ['http://localhost:5173', 'http://localhost:5174'],
+  origin: [
+    'http://localhost:5173',
+    'http://localhost:5174',
+    'https://video-app-frontend-two.vercel.app',
+  ],
   credentials: true,
 }));
 
